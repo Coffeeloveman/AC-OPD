@@ -1,0 +1,1001 @@
+case_number,source,prompt,evaluation_seed,coco_id
+9967,coco-30k,Two trains near railway stops on the tracks. ,91380,387855
+9968,coco-30k,a man standing on the side walk while holding a sign ,65349,474110
+9969,coco-30k,Intersection and lights for Queen St and Bay St.,56803,490153
+9970,coco-30k,Street with light traffic at intersection in large city.,77494,497158
+9971,coco-30k,A bird that is standing on a concrete ledge over the water.,11462,537652
+9972,coco-30k,A white and black bird perched on a wooden fence rail.,42798,382214
+9973,coco-30k,A cake made to look like a colorful train ,2720,564418
+9974,coco-30k,A couple riding on the back of a horse drawn carriage.,42711,313359
+9975,coco-30k,A blue bird is sitting on a wooden post.,58790,191126
+9976,coco-30k,A large bus on the side of the road.,61730,452321
+9977,coco-30k,A herd of sheep walking across a snow covered field.,20785,509116
+9978,coco-30k,Two giraffe standing next to each other on a field.,63313,440842
+9979,coco-30k,A man gets a French kiss from a giraffe ,88533,208494
+9980,coco-30k,A stop and street sign on the side of the street.,79161,107939
+9981,coco-30k,A very tall building with a plaque hanging off of it's side.,76982,190323
+9982,coco-30k,A stop sign and street sign encased in snow and ice.,68051,271240
+9983,coco-30k,People loading onto a orange and silver metro bus.,26141,128372
+9984,coco-30k,A group of people walking on a street by some cars.,35676,205676
+9985,coco-30k,A small bird standing on a dock on the water.,85754,333294
+9986,coco-30k,A street sign is posted near the two story building.,79539,419680
+9987,coco-30k,Twin baby girls wearing hats eat ice cream.,54406,63521
+9988,coco-30k,Red and white fire hydrant sitting on the side of a city street. ,26160,123053
+9989,coco-30k,A grey discolored fire hydrants stands on the street.,48896,435703
+9990,coco-30k,A green shuttle bus taking a turn on a mountain road.,75269,32648
+9991,coco-30k,A street sign for Jack Kerouac (Adler) Road,95404,564317
+9992,coco-30k,A trolley for Adventure World on its track,57838,532142
+9993,coco-30k,Several sheep are standing beside a road while one walks on it.,51216,46962
+9994,coco-30k,some cars on a wet street buildings and traffic lights,60782,168096
+9995,coco-30k,a giraffe staring right into the camera ,6898,486046
+9996,coco-30k,A row of several purple buses at a bus station,8008,46405
+9997,coco-30k,A sign on small post in grass corner of residential parking lot.,12688,414133
+9998,coco-30k,people at costume party dressed up in costumes,61270,398045
+9999,coco-30k,two giraffes are walking around in their pen ,52123,30967
+10000,coco-30k,A bus drives down the middle of a street. ,93348,78696
+10001,coco-30k,a red and white sign and a tree water and a building,45042,416968
+10002,coco-30k,"A left turn signal, stoplight and street sign are hanging on a pole.",8679,372471
+10003,coco-30k,Train conductor standing on a moving train next to some trees.,59685,214468
+10004,coco-30k,a silver and black train on its track and a red light,14360,370929
+10005,coco-30k,People are walking in front of some shops.,22970,163314
+10006,coco-30k,A train turning a corner around a hill outside of an ocean.,70024,161758
+10007,coco-30k,"Two signs in front of a red brick building that say ""Tow Away No Stopping from 4pm to 6pm"" and ""No Parking from 2am to 6am"".",6491,222330
+10008,coco-30k,A sign hanging from the side of a sushi restaurant.,1196,571834
+10009,coco-30k,A small green train traveling down train tracks.,9134,166896
+10010,coco-30k,A sign letting tourist know where to file elephant complaints.,31907,75426
+10011,coco-30k,The cat is standing by the rocking chair in the living room. ,71853,15567
+10012,coco-30k,A traffic light next to another set of traffic lights.,87618,434850
+10013,coco-30k,A tolley car on a brick street in an urban area.,53400,279874
+10014,coco-30k,A red double decker bus parked next to a group of women.,44446,571821
+10015,coco-30k,A sign advertising a cosmetology school on the side of a road.,23195,315209
+10016,coco-30k,a white yellow and blue train at an empty train station,58308,578093
+10017,coco-30k,A couple of giraffe standing next to each other.,76214,272926
+10018,coco-30k,A heard of sheep together in a wheat field. ,42802,430254
+10019,coco-30k,A traffic light hanging off of a metal pole.,98138,580029
+10020,coco-30k,A couple of trains traveling down train tracks.,41840,68036
+10021,coco-30k,a cargo and train on the train tracks,78732,356456
+10022,coco-30k,A long bus being loaded onto a large tow truck.,4021,271248
+10023,coco-30k,A fire hydrant buried in a pile of snow next to a run down building.,86527,363654
+10024,coco-30k,A group of people standing around a herd of animals in a city.,11331,369442
+10025,coco-30k,A couple of giraffe standing next to each other on a field.,29767,263477
+10026,coco-30k,A double sized transit bus followed by a double deck bus.,66943,331386
+10027,coco-30k,A couple of giraffe standing next to each other.,43066,81390
+10028,coco-30k,a couple of animals walking around a farm ,63840,221155
+10029,coco-30k,a group of people getting off a parked bus,25021,263011
+10030,coco-30k,A couple of red umbrellas sitting outside of a small brick building.,33136,264044
+10031,coco-30k,A green and black train sitting on top of snow.,50582,337226
+10032,coco-30k,A wooden bench sitting up against a wall.,63362,411082
+10033,coco-30k,A yellow train parked at a train station next to a platform.,68755,172021
+10034,coco-30k,A group of people riding horses on top of a sandy beach.,8195,434247
+10035,coco-30k,A man standing in front of a mirror with a light around them.,59218,574063
+10036,coco-30k,A white bus parked next to a lush green park.,74088,282940
+10037,coco-30k,An oxen looking at a giraffe near some trees.,97221,464390
+10038,coco-30k,A double decker bus parked next to a crowded sidewalk.,45367,343643
+10039,coco-30k,A couple of double deck tour buses parked at a street side.,41314,160233
+10040,coco-30k,A coliseum near a large set of buildings at a traffic light.,366,298699
+10041,coco-30k,A fire hydrant covered up halfway with snow.,43983,356181
+10042,coco-30k,cars riding down a lit street with a bright light post ,22718,315072
+10043,coco-30k,A street sign sitting along side of train tracks.,59656,245051
+10044,coco-30k,a man and a woman sitting on a bench in front of a building,12875,393075
+10045,coco-30k,a very tall giraffe standing in the wilderness,5249,428858
+10046,coco-30k,A street sign leaned over with the words High Gate Avenue on it.,50149,306477
+10047,coco-30k,A woman feeding a giraffe from her hand in a zoo.,80367,574619
+10048,coco-30k,A double deck tour bus riding through a street.,62993,444236
+10049,coco-30k,A transit bus making a turn into a garage of some sort.,66811,382584
+10050,coco-30k,A motorcycle is parked next to a building.,84282,315621
+10051,coco-30k,A street sign covered in stickers under a breezeway.,61287,174902
+10052,coco-30k,An asian city is all lit up in the dark.,16893,337042
+10053,coco-30k,People stroller through the walkway near a giraffe.,20310,28885
+10054,coco-30k,A woman sits on a bench with her hand up.,2544,381925
+10055,coco-30k,A street sign that has various different directions.,38151,516775
+10056,coco-30k,A red traffic light at a street side.,33071,304240
+10057,coco-30k,A giraffe eats leaves through a wire fence.,53551,498857
+10058,coco-30k,Several sheep are in a grassy field with trees.,16341,268838
+10059,coco-30k,a white and black sea bird standing in very shallow water,70419,485687
+10060,coco-30k,The large bird has a red face and black feathers.,81990,295150
+10061,coco-30k,A sign calls out public parking beneath a street marker.,72128,566103
+10062,coco-30k,"Park with grass, chair and bird on sidewalk.",95426,136008
+10063,coco-30k,There is a television that is on and signs nearby. ,41264,260686
+10064,coco-30k,Woman interacting with giraffe at fence in zoo.,71892,173908
+10065,coco-30k,A double decker bus is shown that is not in service.,46160,95843
+10066,coco-30k,Traffic signals and sign on pole at roadway intersection.,23144,64425
+10067,coco-30k,Someone is holding a bird up to a book. ,65501,176180
+10068,coco-30k,Adult lying obscurely on park bench in wide open area.,26267,51181
+10069,coco-30k,A giraffe running across a desert plain at a high speed.,63827,441445
+10070,coco-30k,The baby lamb is standing on green grass.,586,399957
+10071,coco-30k,a gray bird about to perch on a branch,97035,411188
+10072,coco-30k,A bus is driving on a wet road with many green trees on the roadside.,93459,415536
+10073,coco-30k,a woman is out in a field with sheep ,97835,108953
+10074,coco-30k,A bench next to a tree in a park. ,64839,491508
+10075,coco-30k,"Two street signs read ""Dead End"" and ""College"".",33943,357948
+10076,coco-30k,A pole with three road signs stands in front of a building.,11196,500826
+10077,coco-30k,An locomotive blowing out a cloud of steam.,34766,13127
+10078,coco-30k,a large giraffe is outside eating from a tree,49731,571925
+10079,coco-30k,A train stopped at the station to pick up passengers.,71371,472484
+10080,coco-30k,Many potted plants sit on the side of a road with a no parking sign.,18579,288336
+10081,coco-30k,A lone giraffe standing in the tall bushes.,98352,274678
+10082,coco-30k,A giraffe standing outside of two white doors.,60654,91300
+10083,coco-30k,Some street signs near a big bridge overpass.,51635,260307
+10084,coco-30k,A sign post at a corner in front of a building.,38894,495053
+10085,coco-30k,An aerial view of a train on train tracks.,1847,131295
+10086,coco-30k,Sign on the side of the road welcoming people to Arizona and another sign warning of road work ahead.,59047,269922
+10087,coco-30k,"Signs, cones and lights on a street ahead of construction equipment on a street.",36111,176278
+10088,coco-30k,A person with a safety vest in front of a bus.,34010,320901
+10089,coco-30k,A bus on a divided street near a stop light.,18467,367205
+10090,coco-30k,A man hanging his face out of a train window.,72369,498392
+10091,coco-30k,a street pole with some signs sitting on them,71820,577949
+10092,coco-30k,a street sign on a road near a building,63584,107244
+10093,coco-30k,a black and white photo of a train ,93870,151857
+10094,coco-30k,three children sitting on a bench near one another,57496,440045
+10095,coco-30k,A one way sign that is on a pole.,81647,322824
+10096,coco-30k,a train on a train track at a train station ,20398,80104
+10097,coco-30k,a wooden post holds up a sign off of a road ,19280,79331
+10098,coco-30k,A close up view of a giraffe's face.,17935,231828
+10099,coco-30k,A park bench on a beach of white sand looking out to the ocean.,58034,111988
+10100,coco-30k,A sign is shown at the edge of a street.,41719,122589
+10101,coco-30k,A airplane that is flying in the sky.,20279,401003
+10102,coco-30k,Two giraffes that are standing in the grass.,37213,208671
+10103,coco-30k,A row of buses sitting next to each other in front of a tall building.,65058,388395
+10104,coco-30k,High speed train stopped at the train station.,25925,409009
+10105,coco-30k,a giraffe eating food from a food dispenser ,63910,186637
+10106,coco-30k,A sheep stands out in an open field of grass.,5142,311075
+10107,coco-30k,A bird is standing on the small branch outside. ,84640,98674
+10108,coco-30k,A couple of trains are traveling side by side. ,57811,225225
+10109,coco-30k,A giraffe is sitting down in the wild. ,77924,83958
+10110,coco-30k,Double decker buses driving down the main road.,41738,346716
+10111,coco-30k,A woman walks across the street as a car waits at the traffic signal.,16195,489482
+10112,coco-30k,A few school buses are parked near other vehicles. ,36294,9286
+10113,coco-30k,A pair of sneakers hang in the background at this street corner.,42211,69911
+10114,coco-30k,A green and white bus on street next to dirt area.,29604,226154
+10115,coco-30k,Two people using cleaning brushes on an outdoor monument.  ,50406,528786
+10116,coco-30k,Multiple city buses parked in a storage area. ,39633,448964
+10117,coco-30k,A cat with a tiny hat on top of its head.,17738,285968
+10118,coco-30k,A coupe of road signs near a downtown area or highway. ,42972,66711
+10119,coco-30k,A clock is shown on a wood panel.,21664,400975
+10120,coco-30k,A bus getting ready to get off a bridge on the highway.,79468,87912
+10121,coco-30k,A woman in white shirt climbing onto an elephant.,8564,18896
+10122,coco-30k,The inside of a building is shown with benches.,17211,420882
+10123,coco-30k,A man sitting at a bus stop on a green bench,48188,239492
+10124,coco-30k,An old black and white picture of a bus and homes in the background. ,78745,577866
+10125,coco-30k,Two cats are laying down together sleeping. ,7274,90349
+10126,coco-30k,"An old, rusty fire hydrant, in front of the pole. ",3648,218751
+10127,coco-30k,A fire is going near four lounge chairs. ,70483,333412
+10128,coco-30k,White sheep standing in front of a colorful wall in a building. ,54830,321887
+10129,coco-30k,A distant shot with people approaching the bus. ,92846,54025
+10130,coco-30k,A dead bird being dangled in front of a cat,97997,321861
+10131,coco-30k,a large body of water with trees in the background,49548,458240
+10132,coco-30k,A giraffe that is standing in the grass.,99313,64746
+10133,coco-30k,a public transit bus on a city street ,69052,147725
+10134,coco-30k,Woman out running errands on her bicycle in the street.,3048,249720
+10135,coco-30k,Different kinds of street signs hanging from a pole in the city. ,74946,231460
+10136,coco-30k,two giraffes standing next to each other with a fence between them,74058,107481
+10137,coco-30k,a cute baby giraffe standing next to a bigger giraffe ,24372,416240
+10138,coco-30k,a group of people standing around while looking a bunch of little birds ,84723,424793
+10139,coco-30k,Three adult giraffe stand at a grove of trees.,45377,458572
+10140,coco-30k,A monitor showing a film on an airplane.,43927,409914
+10141,coco-30k,A stop sign and fire hydrant on the side of the road.,44729,416125
+10142,coco-30k,A double decker bus with a man posing by the door.,10972,90804
+10143,coco-30k,A turkey that is cooking in a large roaster oven on the counter. ,54849,69536
+10144,coco-30k,A boy stands out the edge of a moving train. ,41913,543676
+10145,coco-30k,A train speeds by a field in a black and white photo.,37939,210442
+10146,coco-30k,A train driving along the train tracks in the day.,56600,272131
+10147,coco-30k,a red white and green fire hydrant and a fence,86752,22113
+10148,coco-30k,That looks like a wall mural in the background of this photo with a lot of sheet.,11804,173574
+10149,coco-30k,That small plane looks like it is ready for takeoff.,6885,12471
+10150,coco-30k,some children are riding on a mini orange train,12613,1353
+10151,coco-30k,three giraffes some brown and green grass some bushes and trees,75234,325874
+10152,coco-30k,People are sitting on the sidewalk and relaxing by the river.,1964,302318
+10153,coco-30k,There is a stop sign outside of a bus window.,18802,196754
+10154,coco-30k,Men on a safari with an elephant and photo equipment.,55915,441156
+10155,coco-30k,A group of giraffes eating a plant from a hanging basket.,84680,363319
+10156,coco-30k,A picture of a red bus waiting for passengers.,3112,391187
+10157,coco-30k,The bluebird is just sitting quietly on the branch.,66745,396252
+10158,coco-30k,A toy horse is sitting on a sidewalk next a fire hydrant.,19684,514248
+10159,coco-30k,A blue street sign with a cartoon cop warning about drinking and driving.,43605,18058
+10160,coco-30k,Three sheep are grazing in the field next to the water.,75370,340272
+10161,coco-30k,An airplane is landing on the runway at the airport.,68890,309530
+10162,coco-30k,A black and tan cat standing in the dirty grass. ,24753,554958
+10163,coco-30k,A group of sheep standing next to each other on a field.,50838,198960
+10164,coco-30k,"stop sign that says no vehicles past posts in front of building",16372,374669
+10165,coco-30k,A fire hose sitting on top of a man hole cover near a yellow post.,26063,387244
+10166,coco-30k,A large passenger jet with it's landing gear down.,52599,156445
+10167,coco-30k,A train on a track traveling through a countryside. ,93745,427646
+10168,coco-30k,A black and white picture of a bird flying over a ocean,51929,191425
+10169,coco-30k,A city street sign near some very big palm trees.,91882,468935
+10170,coco-30k,Some smiling happy skiers riding on a lift.,6204,434618
+10171,coco-30k,Commercial airliner over runway at airport on smoggy day.,27365,503292
+10172,coco-30k,One train riding on the multiple train tracks side by side. ,3247,252968
+10173,coco-30k,A guy in funny hat holding a very big bird.,48889,62549
+10174,coco-30k,a number of street signs with a business sign in the background,73897,553420
+10175,coco-30k,An umbrella lies behind a park bench that a small television is on.,39108,493435
+10176,coco-30k,there are three she eps standing together on the grass,99000,772
+10177,coco-30k,there is a animal walking down a narrow road,81560,37457
+10178,coco-30k,A yellow cat is wearing a blue plastic baseball hat.,29844,475732
+10179,coco-30k,A bus about to stop to pick up passengers.,58027,550349
+10180,coco-30k,a few big buildings with roads next to them,74120,23019
+10181,coco-30k,some old dirty pipes laying on the ground,83035,463615
+10182,coco-30k,a blue and white passenger train coming to a stop,87357,150893
+10183,coco-30k,a red double decker bus is seen coming up the street,52617,315976
+10184,coco-30k,"Corner of Broadway, West 32nd Street, and Korea Way.",95718,310622
+10185,coco-30k,The orange fire hydrant is on a sidewalk in front of a brick building.,55768,268641
+10186,coco-30k,A building with a sign that reads One India Buildings.,83292,92604
+10187,coco-30k,Washed out stop sign with a 4-way sign underneath.,98409,568425
+10188,coco-30k,Single train parked at a train station on a clear day.,44651,206994
+10189,coco-30k,silohette of a man against  the whiteness of the sky surrounding him,32071,389532
+10190,coco-30k,A close shot of two separate trains. ,49080,304316
+10191,coco-30k,Several books are stacked on a table. ,86634,82258
+10192,coco-30k,A row of birds are flying against a blue sky.,69544,536110
+10193,coco-30k,"lots of sheep grazing on a hillside, with people in background",94588,206933
+10194,coco-30k,A dark street with a bicycle near a tree on the side of a building. ,65156,143560
+10195,coco-30k,A swan in the water near a boat tied to a dock.,93939,475904
+10196,coco-30k,A Stop sign is at the corner of a grassy area.,89630,293782
+10197,coco-30k,a stack of traffic signs on a pole next to a street.,17835,11615
+10198,coco-30k,A street sign showing a person walking with a child and a bike sits on the sit of the road. ,14504,114855
+10199,coco-30k,A cat is wearing a pink wool hat.,68301,238602
+10200,coco-30k,A passenger bus pulling up to the side of a street.,37851,5037
+10201,coco-30k,Several birds with black and yellow feathers sitting on some branches.,83916,284594
+10202,coco-30k,A large bus and a truck on a street.,74122,442667
+10203,coco-30k,A sign for a dancing club is hanging from a building.,51593,156606
+10204,coco-30k,A train passing by an empty platform. ,23423,27874
+10205,coco-30k,View of a snow capped mountain above trees and a bench.,88028,189245
+10206,coco-30k,A stop sign is hanging from a metal post.,32959,386633
+10207,coco-30k,A guy is near a busy street in a foreign country.,31157,158118
+10208,coco-30k,a man is standing in the woods wearing a hat and glasses,37647,262175
+10209,coco-30k,A lot of birds on logs floating in the water.,98080,446637
+10210,coco-30k,the people are using the kiosk on the TAB van,78894,576449
+10211,coco-30k,A high speed train is seen in the station.,25971,159684
+10212,coco-30k,A man is straightening his tie in front of a mirror.,85116,208044
+10213,coco-30k,Train traveling through countryside near tall brick structure.,23235,124621
+10214,coco-30k,Large clock tower overlooking a busy street during the day.,4473,579859
+10215,coco-30k,Garden with a assortment of plants surrounding a bench with a sleeping cat,62161,258773
+10216,coco-30k,Several buses and cars driving down a busy street.,49564,18366
+10217,coco-30k,A large long train on a steel track.,74035,450695
+10218,coco-30k,A man that is standing in the street near a bus.,94765,417115
+10219,coco-30k,Four smaller dogs are running away from the women on the bench. ,36755,372819
+10220,coco-30k,A man with his shirt off sitting by the shoreline sunning himself. ,86689,49259
+10221,coco-30k,A man smiling while sitting at a table drinking beer. ,66541,345139
+10222,coco-30k,A couple of birds standing in the water.,60451,140636
+10223,coco-30k,A wooden bench has a company advertise on it. ,66118,189782
+10224,coco-30k,Several Zebra are together through the fence. ,90790,526132
+10225,coco-30k,there is a bird that is sitting at the top of a branch,46957,482477
+10226,coco-30k,A large brick building is sitting behind a tree. ,271,16689
+10227,coco-30k,A young boy seems to be trying to feed a giraffe. ,80448,35429
+10228,coco-30k,a large air plane on a run way,35782,338065
+10229,coco-30k,A flock of sheep graze beneath trees in a green pasture filled with wildflowers.,93881,160820
+10230,coco-30k,A green train traveling through a forest with trees.,10524,332153
+10231,coco-30k,Some street lights are hanging at an intersection.,80630,568115
+10232,coco-30k,A train engine is sitting at a train station.,94971,286021
+10233,coco-30k,People at a train station boarding a train before it leaves.,69240,564934
+10234,coco-30k,A bus that is sitting by a car in the street.,49030,128833
+10235,coco-30k,Two buses that are sitting under a metal frame.,74545,531796
+10236,coco-30k,A yellow bus that is sitting in the grass.,96312,387387
+10237,coco-30k,A clock that is on the side of a tower.,95973,399177
+10238,coco-30k,there are several street signs on the same wood poles,1844,436492
+10239,coco-30k,Three giraffes are eating food from the feeder.,70410,126638
+10240,coco-30k,A red fire hydrant with a sticker of several animals on it,63628,204871
+10241,coco-30k,A Jet2 airplane parked out on the edge of the tarmac,64809,105552
+10242,coco-30k,there are many rocks on the side of this road,94164,268770
+10243,coco-30k,A couple of sheep standing in the tall grass.,45151,63973
+10244,coco-30k,A group of birds and a man in a small boat.,89197,563056
+10245,coco-30k,a train getting ready to go into a tunnel ,80019,46912
+10246,coco-30k,A large green airplane in a stationary position.,34301,100974
+10247,coco-30k,A chair and a table in a small room.,47185,575355
+10248,coco-30k,A couple of giraffes that are standing in the dirt.,83222,476652
+10249,coco-30k,A black and white image of a huge heard of sheep. ,6691,327834
+10250,coco-30k,A large white bus sitting in front of a tall building.,83432,138979
+10251,coco-30k,A train that is on a track next to the trees.,48901,64859
+10252,coco-30k,Both benches have a caution notice on them. ,86533,214109
+10253,coco-30k,there is a city bus that has stopped to pick up passengers,24324,279097
+10254,coco-30k,A bird is standing in what seems to be an apple tree. ,87304,437206
+10255,coco-30k,A giraffe that is standing in the grass.,4550,271148
+10256,coco-30k,A large range of mountains stretch across the sky.,30360,427193
+10257,coco-30k,Large giraffe sticking its neck out in an open field. ,14433,453104
+10258,coco-30k,A traffic light on a street with some people.,98828,111546
+10259,coco-30k,there is a small yellow and white bird sitting on a branch,36604,504921
+10260,coco-30k,A small group of sheep standing together next to a building.,61148,5992
+10261,coco-30k,Road signs litter the side of a road.,19598,317130
+10262,coco-30k,a stop sign and two brown and white street signs ,52946,172856
+10263,coco-30k,a blue bird sitting on someone's arm in a room ,6295,558169
+10264,coco-30k,A sign and a pole beside a building.,64414,527501
+10265,coco-30k,there is a large concrete sign small buildings behind it,50143,315128
+10266,coco-30k,there are blue lights shining threw palm trees ,30597,459374
+10267,coco-30k,A gold bus traveling on a single lane road,95638,119402
+10268,coco-30k,a red white and black plane parked inside a building ,98025,120068
+10269,coco-30k,there is two picture of a giraffe in the wild,49264,346265
+10270,coco-30k,there is a very colorful bus coming up the street,50259,96689
+10271,coco-30k,"Two large trains at a modernized train station, people walking about.",9259,234889
+10272,coco-30k,"A dark green and yellow striped train that says ""Duke of Edinburgh"" on a train track while a lady takes a photo with her camera. ",68179,179218
+10273,coco-30k,A bird walks along on a beach with other members of its kind.,40899,502715
+10274,coco-30k,a fire hyrdant sitting on the sidewalk next to the road ,63409,193717
+10275,coco-30k,A seagull is flying over the ocean on a cloudy day.,51917,515911
+10276,coco-30k,a brown black and white bird and some plants grass and leaves,47292,528269
+10277,coco-30k,there is a small bird sitting on the ledge of a building,54206,557686
+10278,coco-30k,there is a sheep behind a fence standing in the snow,53155,578595
+10279,coco-30k,A mother duck with her ducklings in a pond. ,84748,297017
+10280,coco-30k,Child with goggles and cat and baseball with wood background,18044,324135
+10281,coco-30k,A large building with a tower and clock on top.,9111,149964
+10282,coco-30k,Giraffe with large trees grazing in gray sky,7185,289337
+10283,coco-30k,"Buildings with large signs ""Park Here"" with rainy cement",67693,320232
+10284,coco-30k,People on corner with cars on street and stoplight with building,46010,59455
+10285,coco-30k,A large group of people standing in the street.,91620,100723
+10286,coco-30k,A stop sign with a truck leaving a business establishment.,14660,278535
+10287,coco-30k,A wooden bench on the ground next to some trees.,58795,3217
+10288,coco-30k,Two giraffe snuggling each other's neck on a field.,73542,202438
+10289,coco-30k,A wet rain soaked street surrounded by buildings and trees,96947,175867
+10290,coco-30k,A train that is sitting on the tracks under wires.,6634,371945
+10291,coco-30k,A light that is shining on a sign.,10759,88517
+10292,coco-30k,A street sign that is on the side of a pole.,24991,124297
+10293,coco-30k,A man in a hat leaning against a pole,54083,289594
+10294,coco-30k,A train engine parked under a passage way on some tracks.,53050,196799
+10295,coco-30k,A blue and yellow colored bird perches on a tree branch.,35351,108982
+10296,coco-30k,A herd of sheep standing on top of a lush green field grazing.,10140,321705
+10297,coco-30k,A man doing farm work on a tractor in a field.,90730,527440
+10298,coco-30k,A red small engine plane in motion on a field.,85275,376996
+10299,coco-30k,Two street signs on the corner of a stone wall.,94187,333697
+10300,coco-30k,Ducks walking through the parking lot of a Sam's Club.,4991,530952
+10301,coco-30k,"An intersection with a street sign, a person and a stop sign",90571,475882
+10302,coco-30k,there is a man wearing a suit sitting on a street bench,11012,258209
+10303,coco-30k,A stop sign is sitting in piles of snow.,55789,15802
+10304,coco-30k,A yellow scooter bike is by a fire hydrant.,73884,269784
+10305,coco-30k,Two trains passing in different directions in a train yard.,10249,124294
+10306,coco-30k,Traditional view of crowded city residences with big bridge at the end of the street.,78892,11320
+10307,coco-30k,there is a bench on cornet looking out at the water,55964,518030
+10308,coco-30k,A group of giraffe standing next to a forest with lots of trees.,38217,224364
+10309,coco-30k,A small bus driving down a street next to a sidewalk.,80079,447991
+10310,coco-30k,A very cute giraffe making a funny face.,9328,17031
+10311,coco-30k,A hand holding a piece of cinnamon roll,3728,53082
+10312,coco-30k,A bird on a branch in a tree ,44309,574256
+10313,coco-30k,A chick inside of an oven covered in herbs and seasoning.,32377,150244
+10314,coco-30k,"Street signs at an intersection, silhouetted against trees and a blue sky",14839,498975
+10315,coco-30k,Two people lying on beds in a hotel room ,88414,426165
+10316,coco-30k,"Three with colored birds standing on a wet surface, each bird standing on one leg.",62975,190160
+10317,coco-30k,a busy street with cars and trucks down it,7782,560222
+10318,coco-30k,A train coming on the tracks  on a sunny day ,69315,329711
+10319,coco-30k,there are many bags and luggages on the floor,58096,533532
+10320,coco-30k,The train is passing by the open field.,25596,327388
+10321,coco-30k,there is a old rusted train sitting on the ground,15793,99283
+10322,coco-30k,A pole with multiple traffic signs near trees and bushes. ,42564,404338
+10323,coco-30k,"An ""ANA"" blue and white airplane at an airport. ",72769,277146
+10324,coco-30k,A man standing near an intersection with street lights. ,26670,213276
+10325,coco-30k,Four giraffes are standing inside a pen with the gate open ,76690,434804
+10326,coco-30k,there is a red and a yellow bus parked under a tree,77447,36990
+10327,coco-30k,Birds with long legs walking in the water near a beach.,95831,134778
+10328,coco-30k,a close up of a bench on a city street ,25627,549965
+10329,coco-30k,A duck walking in the dry grass near a lake.,8201,474920
+10330,coco-30k,a small bird on a branch in a tree,34683,231362
+10331,coco-30k,A dog with a hat and a person in a truck.,9480,53529
+10332,coco-30k,a small bird on the ground near bushes,82881,284292
+10333,coco-30k,Water is spewing form the ground while people watch on.,61827,233491
+10334,coco-30k,Two sheep running in the snow with something covering their bodies. ,80660,381786
+10335,coco-30k,A woman is feeding a giraffe in a sandy plain. ,21458,517318
+10336,coco-30k,A street sign is underneath a concrete overpass. ,84899,379190
+10337,coco-30k,a vintage photo of a couple of people sitting on a bench,78060,149592
+10338,coco-30k,A bus all lite up inside and out with diffrent colors . ,32074,354229
+10339,coco-30k,A side view of a plane flying in the clear blue sky,47664,545407
+10340,coco-30k,One of the blues brothers characters as a statue . ,23510,513692
+10341,coco-30k,A train is traveling down the rail road tracks. ,12690,303863
+10342,coco-30k,A red double decker bus is driving down the street. ,85229,450607
+10343,coco-30k,"A truck, largely covered in graffiti, is parked near a stop sign on a hill.",18488,469877
+10344,coco-30k,a train on a train track at a station ,46728,231691
+10345,coco-30k,A train is making its way down the tracks. ,73441,323751
+10346,coco-30k,A man getting off a double decker bus,48506,487692
+10347,coco-30k,a train on a train track near many trees ,51373,316672
+10348,coco-30k,A passenger train is going across a bridge,94254,111096
+10349,coco-30k,Several different fire hydrants that have been painted various colors.,98867,338191
+10350,coco-30k,The train is for decoration out in the front of the building. ,51008,322831
+10351,coco-30k,a cat is sitting on a wooden bench outside,14212,92795
+10352,coco-30k,A man that is standing in the dirt.,39508,132791
+10353,coco-30k,A giraffe standing on a grass covered field.,89949,152870
+10354,coco-30k,A giraffe at the zoo looks right at the camera ,15433,351903
+10355,coco-30k,A train that is on the tracks next to the trees.,87989,454561
+10356,coco-30k,A couple of giraffes that are standing in the grass.,99108,505440
+10357,coco-30k,A building in the sky that has the lights on.,49315,571242
+10358,coco-30k,A boy is jumping over a hurdle on his skateboard. ,67982,338948
+10359,coco-30k,A boy in blue hat riding on a carousel.,42943,122582
+10360,coco-30k,A wall covered in graffiti next to a sidewalk.,39821,524742
+10361,coco-30k,A giraffe standing in its zoo enclosure on a sunny day,82059,289754
+10362,coco-30k,This is a picture of a post with several street signs attached. ,27954,358795
+10363,coco-30k,a fire hydrant in a field with trees in the background,86202,279154
+10364,coco-30k,A picture of a train yard for passenger trains.,64432,556653
+10365,coco-30k,A group of people that are standing around giraffes.,56992,293034
+10366,coco-30k,Birds walking around on a large rock by the ocean,52795,556248
+10367,coco-30k,An orange-and-black cat wearing a tiny black hat.,75771,203463
+10368,coco-30k,A skyscraper reflecting the blue sky near a street lamp,6975,405213
+10369,coco-30k,The view of a traffic light through a car windshield.,30993,336579
+10370,coco-30k,a giraffe in a field with another in the background,66650,475667
+10371,coco-30k,A full shot of a big yellow bus. ,77095,172498
+10372,coco-30k,A traffic light sitting next to a tree near a sign.,61937,538828
+10373,coco-30k,A traffic light hanging over a street next to cross walks.,14226,155671
+10374,coco-30k,A large decorated bus has a couple of folks standing by it. ,82689,524450
+10375,coco-30k,A couple of giraffes are standing in the wild. ,9953,505538
+10376,coco-30k,A cement bench near a railing that overlooks a large body of calm water.,92229,82678
+10377,coco-30k,A street sign prohibiting vehicles in front of a store.,17074,276707
+10378,coco-30k,A couple of vehicles are side by side. ,75708,142585
+10379,coco-30k,A couple of people who are standing in the street.,23389,64902
+10380,coco-30k,Two signs that are on a pole in the snow.,98541,101022
+10381,coco-30k,A train is traveling down the railroad tracks. ,29233,59009
+10382,coco-30k,A giraffe that is standing up in the grass.,29963,76026
+10383,coco-30k,A road sign is next to a red traffic light. ,60992,249404
+10384,coco-30k,A traffic light by a Lutz road sign. ,46530,100087
+10385,coco-30k,A bus that is sitting in the street.,55352,339344
+10386,coco-30k,A taxi cab that is sitting in the street.,44099,237324
+10387,coco-30k,A building that has a rainbow above it.,70406,326627
+10388,coco-30k,People are walking around outside a huge church.,22581,459103
+10389,coco-30k,A yellow tax sitting next to a car with lots of yellow bananas.,54673,180329
+10390,coco-30k,A black cat with a hat on the ground.,59287,108244
+10391,coco-30k,a picture of a bunch of train cars colored red.,89858,87503
+10392,coco-30k,I stop sign that has another sign below it warning that traffic doesn't stop.,6845,562737
+10393,coco-30k,A bench and trees on top of a hill.,74341,571531
+10394,coco-30k,A herd of sheep grazing on grass in a field.,12305,579885
+10395,coco-30k,a bus pulling up to the bus stop in a city,50625,463084
+10396,coco-30k,a sunset over the water with birds in the air,26011,47898
+10397,coco-30k,Top of a fire hydrant covered in pink paint.,12175,423256
+10398,coco-30k,A purse is sitting on top of a cutting board.,49851,12268
+10399,coco-30k,A banana sitting on top of a sidewalk near a street.,39654,306989
+10400,coco-30k,A airplane is on display behind an enclosure with snow on the ground,98592,399966
+10401,coco-30k,A woman sitting on a unique chair beside a vase. ,91628,327601
+10402,coco-30k,a stop sign and railway crossing sign on a pole,31417,44520
+10403,coco-30k,The train moves thru this part of the city.,65198,270009
+10404,coco-30k,A bird looks out across a body of water.,7773,480205
+10405,coco-30k,Cars have stopped for a red light at the top of a hill. ,2847,473050
+10406,coco-30k,A large group of chickens stand together in a building. ,10635,500468
+10407,coco-30k,A seagull drinks water from a pool of water. ,6209,213361
+10408,coco-30k,A man rides a horse through a creek.,55270,324776
+10409,coco-30k,Two roosters standing next to a wooden fence.,63236,335929
+10410,coco-30k,A bird sitting on a branch outside above rocks.,35858,373591
+10411,coco-30k,The welcome sign in the city of Reno on the street.,63070,453427
+10412,coco-30k,THERE ARE SHEEPS THAT ARE EATING GRASS IN THE FIELD,1401,558483
+10413,coco-30k,a busy street with a lot of cars on it,80570,572889
+10414,coco-30k,An airport topped with lots of planes under a cloudy blue sky.,57916,262940
+10415,coco-30k,A bird flying through a blue sky with wide wings.,30128,264335
+10416,coco-30k,A group of animals grazing on a lush green field.,65253,44699
+10417,coco-30k,"This highway is empty this early on the morning,",83842,244379
+10418,coco-30k,A white bus parked next to a sidewalk near a fence.,11003,201934
+10419,coco-30k,A blue bus driving down a street next to trees.,82788,374485
+10420,coco-30k,A couple of double decker buses driving down a street.,11012,242034
+10421,coco-30k,A traffic light sitting on the side of a road.,90587,181007
+10422,coco-30k,A humming bird standing on top of a green feeder.,15627,284279
+10423,coco-30k,A stop sign and a one way sign are on the corner of a town block.,25761,567644
+10424,coco-30k,A train with a green and orange stripe is sitting on the tracks.,7585,225093
+10425,coco-30k,A float in a parade on a sunny day.,14329,38029
+10426,coco-30k,A train is sitting beside a railroad track.,98730,387216
+10427,coco-30k,A blue street sign attached to a pole.,51403,309571
+10428,coco-30k,A traffic sign hung upside down on a pole. ,44309,172979
+10429,coco-30k,A female sheep with her two young lambs.,18111,370609
+10430,coco-30k,A group of people walking across a busy city street.,48296,184324
+10431,coco-30k,A train car sitting underneath a enclosure near a pole..,81472,399567
+10432,coco-30k,A very cute goat standing in some very tall grass.,15752,300737
+10433,coco-30k,A big city street at night with the ghost of a taxi driving through an intersection.,10873,561570
+10434,coco-30k,A very cute cat near a bunch of birds.,89154,9041
+10435,coco-30k,Lambs grazing in a green pasture near the seaside.,43121,169389
+10436,coco-30k,"A very large, older bus sitting in the grass.",69333,373521
+10437,coco-30k,A small green bridge over a quiet looking road.,28052,483469
+10438,coco-30k,A passenger train that is going over a bridge.,55480,78892
+10439,coco-30k,A giraffe out in the wild on a cloudy day ,96973,420466
+10440,coco-30k,A wooden bench that is overlooking a body of water.,35838,573033
+10441,coco-30k,A fence lines the street and creates a barrier from sidewalk.,33019,301926
+10442,coco-30k,People crossing a street in front of a taxi and tour bus.,43179,373353
+10443,coco-30k,A fire department with a sign out front ,95934,308391
+10444,coco-30k,A transit bus riding through a city street at night.,69668,176037
+10445,coco-30k,A bullet train is going through a tunnel.,65884,344513
+10446,coco-30k,A young couple has just gotten married. ,21545,34299
+10447,coco-30k,Yellow train cars sitting on sidetrack in urban area.,7526,175197
+10448,coco-30k,A very bright light shining down on some signs at night.,67862,218357
+10449,coco-30k,A stop sign sitting right in a flowering tree ,38648,529777
+10450,coco-30k,Giraffe chewing on grasses looking over wire fence in zoo enclosure.,51762,111054
+10451,coco-30k,A group of people standing at a station by a train.,72496,435481
+10452,coco-30k,A double deck tour bus riding below the Big Ben Clock Tower.,82029,26501
+10453,coco-30k,Signs along a street on a rainy day.,8971,93154
+10454,coco-30k,a yellow pipe next to a bricked pavement and a bush.,94319,97767
+10455,coco-30k,Snow covered benches near a body of water. ,55459,286591
+10456,coco-30k,"A long, yellow school bus sitting in grass.",22525,479556
+10457,coco-30k,A bus on a street that only allows buses.,78197,138601
+10458,coco-30k,Birds perch on a bunch of twigs in the winter.,40598,143
+10459,coco-30k,A tree has a no parking sign taped to its trunk.,86266,34089
+10460,coco-30k,A black and white picture of vehicles and people in the street. ,87454,222548
+10461,coco-30k,a giraffe standing on grass crooks its neck ,25944,316359
+10462,coco-30k,A group of men is standing on a sidewalk with buses nearby.,23913,562632
+10463,coco-30k,a double decker red bus stopped outside of a brick building,16461,177173
+10464,coco-30k,An airplane is flying against a partly cloudy sky.,44505,69584
+10465,coco-30k,A group of giraffes is standing next to a fence.,3615,482081
+10466,coco-30k,a number of books and magazines near a laptop,76340,257629
+10467,coco-30k,A side view of a train passing through a mountain trail.,24107,52790
+10468,coco-30k,a close up of a vandalized stop sign ,14056,522940
+10469,coco-30k,"A snowy, icy, empty city street and a stoplight.",5226,491470
+10470,coco-30k,A double deck tour bus riding down a street.,29859,273914
+10471,coco-30k,Two giraffes move around in an enclosure next to some trees.,94647,186556
+10472,coco-30k,A skier standing behind a difficulty level sign on the slope,44959,243896
+10473,coco-30k,An orange train engine moves down the track with one train car behind it.,19013,379800
+10474,coco-30k,There is a sign with both French and English on it.,40131,495014
+10475,coco-30k,A small train ride with little tracks through the grass,85657,153832
+10476,coco-30k,A train engine carrying carts down a track.,8980,149588
+10477,coco-30k,A single giraffe feeding on some thin tree branches.,93114,196484
+10478,coco-30k,A small green sign for a state line by the road.,94303,162358
+10479,coco-30k,A fire hydrant that is painted white and red,3944,486905
+10480,coco-30k,a blurry photo of a yellow fire hydrant,64295,331024
+10481,coco-30k,Two white doves huddle close together while sitting on a branch.,97725,375405
+10482,coco-30k,A train station with an awning is depicted with a train on the right platform.,92658,25181
+10483,coco-30k,A wet street with a stop sign on the corner.,46985,362123
+10484,coco-30k,Several lambs and sheep standing on hay and eating it.,14312,545867
+10485,coco-30k,An empty park bench sitting in front of trees.,78894,534377
+10486,coco-30k,a fire hydrant on a city side walk with bushes,32666,499768
+10487,coco-30k,A bus heading to Mission Ferry Plaza waiting for passengers.,22543,52952
+10488,coco-30k,Two giraffe moving very quickly in the woods.,82550,211069
+10489,coco-30k,A red bus stopped at a bus stop near a building.,76225,215287
+10490,coco-30k,a close up of a street sign on a street corner,33868,26879
+10491,coco-30k,A woman rides a horse in the middle of a street.,48487,301937
+10492,coco-30k,A white bus route sign hanging from the side of a black pole.,12410,47395
+10493,coco-30k,A blue road sign with arrows and the words Atlas Rd Pretoria.,61754,68838
+10494,coco-30k,A woman sitting in front of the Eiffel tower near pigeons.,500,456496
+10495,coco-30k,Sheep graze in a large field with trees behind them.,45278,156195
+10496,coco-30k,an red and white fire truck and a red truck and buildings,10165,240119
+10497,coco-30k,I am unable to see the image above.,98098,31601
+10498,coco-30k,A street with barely any traffic line with street lights.,54608,567118
+10499,coco-30k,Red wooden door with a stop sign requiring ID,9374,308599
+10500,coco-30k,A green stop light that is hanging above the street.,18714,527379
+10501,coco-30k,A sidewalk sitting along side of a building at night.,4053,390083
+10502,coco-30k,A model train set sitting in front of a brick wall.,94976,214930
+10503,coco-30k,A bird perched on top of a tree branch.,30576,67419
+10504,coco-30k,A pile of bananas sitting on top of a white table.,60391,64409
+10505,coco-30k,There is a red fire hydrant partially covered in ash.,61526,267164
+10506,coco-30k,a bus on a city street next to a traffic light,76318,567013
+10507,coco-30k,A bus at a traffic intersection in a city. ,28,330408
+10508,coco-30k,A bus approaching an intersection at a green light. ,31003,271917
+10509,coco-30k,A small red airplane on the runway at the airport. ,69578,497096
+10510,coco-30k,A young woman poses by a giraffe statue which appears to give her a kiss.,39108,389453
+10511,coco-30k,Seven giraffe are standing around a bush in a field.,47740,490741
+10512,coco-30k,A man sitting on a train at a table using a laptop.,38029,14226
+10513,coco-30k,A picture of a fire hydrant that is cut in half.,13649,149371
+10514,coco-30k,AN orange version of the Eiffel tower in the middle of a city.,37838,109046
+10515,coco-30k,A field filled with purple flowers and green plants.,74667,311746
+10516,coco-30k,A bench sitting in a grassy area. ,19563,120831
+10517,coco-30k,A rams head is on a multi-colored shelf.,90320,504256
+10518,coco-30k,a green and white bus pulling up to a bus stop in a city,17072,98431
+10519,coco-30k,A man holding a turkey that he murdered.,30427,1948
+10520,coco-30k,A line of people is getting on to a bus.,50763,47596
+10521,coco-30k,A sign hanging from the side of a building advertising a store.,41449,450786
+10522,coco-30k,A wooden bench sitting on top of a grass hillside near the ocean.,7738,182179
+10523,coco-30k,A man punching an innocent giraffe in the side of it's head.,64241,130599
+10524,coco-30k,A gray and black bird sitting next to the ocean.,23895,63480
+10525,coco-30k,A group of buses sitting in a rural area.,43033,125645
+10526,coco-30k,An older man is sitting on the bus above a movie advertisement.,23623,570539
+10527,coco-30k,A young girl sitting on a park bench.,99741,470536
+10528,coco-30k,Two blue buses are seen parked next to each other.,12768,450479
+10529,coco-30k,A street sign with direction lights covered in black,49305,105537
+10530,coco-30k,A ram sitting on top of a hill in the day.,78632,192479
+10531,coco-30k,a sign showing stop on the street besides buildings,7364,460962
+10532,coco-30k,A man herding sheep into an open pen.,61644,286327
+10533,coco-30k,The red tow truck is pulling a yellow double decker bus.,75526,97249
+10534,coco-30k,A pedestrian crossing sign sitting underneath a street sign.,71236,375363
+10535,coco-30k,A couple of giraffe standing next to each other in a  forest.,96992,524621
+10536,coco-30k,A white bus sitting on the side of a street.,64176,403294
+10537,coco-30k,A person standing next to a  wooden bench near street lights.,12476,106487
+10538,coco-30k,Large sized public transit bus with two levels.,63636,498274
+10539,coco-30k,A giraffe drinking water from a  river on a beach.,68121,15085
+10540,coco-30k,A white bus parked on the side of a road.,32882,466652
+10541,coco-30k,A train traveling through a lush green rural countryside.,50239,567315
+10542,coco-30k,A power line with lots of different components.,38590,94663
+10543,coco-30k,A train engine at a station with vehicles beside it.,50981,139740
+10544,coco-30k,A bird flies over a large body of water. ,48435,568191
+10545,coco-30k,A yellow and blue train traveling along tracks.,3650,143217
+10546,coco-30k,A crowd of people walking across a cross walk.,10383,575610
+10547,coco-30k,a tour boat resting in  the water next to a dock and underneath a bridge,31916,40894
+10548,coco-30k,a fire hydrant sitting next to a sidewalk with trees and an apartment building in the  background,79746,482485
+10549,coco-30k,A red fire hydrant next to a h sign,49217,302089
+10550,coco-30k,A black and white dog sitting on a park bench,10750,35438
+10551,coco-30k,A woman petting a giraffe that's leaning over a rail.,82841,191758
+10552,coco-30k,on the street showing a sign on the road,48362,456420
+10553,coco-30k,A large commercial airplane parked on the runway,74559,266099
+10554,coco-30k,A couple of buses driving down a city street.,14025,293909
+10555,coco-30k,a train approaching a station with people waiting to board,94807,174544
+10556,coco-30k,A giraffe running across a large dirt field.,60043,402926
+10557,coco-30k,A long train traveling through a train yard.,19611,100274
+10558,coco-30k,A brown sheep standing on top of a lush green field.,1646,186009
+10559,coco-30k,A giraffe standing on a dirt road next to plants.,97210,176629
+10560,coco-30k,A rusted out train engine sitting next to a green forest.,4649,57244
+10561,coco-30k,A man opening a fire hydrant spewing out rusty water into a street.,47703,273198
+10562,coco-30k,A red stop sign leaning over on it's side.,42515,214698
+10563,coco-30k,A tourist looks at sheep grazing in a yard,77007,333730
+10564,coco-30k,That aircraft is for display not for riding.,2897,78979
+10565,coco-30k,A traffic light sitting above a street with vehicles.,35254,539310
+10566,coco-30k,A giraffe standing next to a pile or rocks.,67678,142189
+10567,coco-30k,A bird sitting on top of a green lily pad.,14798,240417
+10568,coco-30k,A red double decker bus driving down a street.,1861,284160
+10569,coco-30k,A clock hanging off the side of a  all building.,87255,92488
+10570,coco-30k,a hand feeding food to two giraffes behind a fence,30196,138095
+10571,coco-30k,A field full of lots of yellow flowers with a train passing it by.,76543,406097
+10572,coco-30k,THERE ARE TWO PUG DOGS THAT ARE SITTING ON THE BENCH ,99978,521133
+10573,coco-30k,A giraffe stands in the middle of a sandy area.,31553,338532
+10574,coco-30k,A group of giraffe standing next to each other.,39186,101341
+10575,coco-30k,A child's train traveling down tracks with lots of children riding on it.,88203,158084
+10576,coco-30k,Several goats are resting at the base of a tree.,78038,155877
+10577,coco-30k,A large sign hanging on the side of a metal structure.,23422,361831
+10578,coco-30k,THERE IS A PAPER DOLL SOMEONE IS HOLDING IN THEIR HAND ,56820,523974
+10579,coco-30k,A metal pole with four different street signs hanging on it's side.,32962,124983
+10580,coco-30k,A large neon sign sitting next to a green traffic sign.,27028,125182
+10581,coco-30k,A water fountain sitting in the middle of a lot of green plants.,87533,88748
+10582,coco-30k,A bright yellow transit bus is making it's way down a street in the dark.,76962,269632
+10583,coco-30k,A man has stopped in the middle of the street and his hands are full.,11610,34900
+10584,coco-30k,There is a blue and yellow transit bus stopped to pick up passengers.,7382,51167
+10585,coco-30k,A group of giraffe standing on top of a lush green field.,86033,388812
+10586,coco-30k,Two giraffes are munching on leaves in a grassy field. ,8146,558927
+10587,coco-30k,A passenger train is traveling over a bridge.,74335,178072
+10588,coco-30k,A convex mirror shows the entire front of a school bus that it is connect to.,40489,578270
+10589,coco-30k,A red brick building with a street sign sitting outside of it.,34356,240767
+10590,coco-30k,A very cute flock of sheep in a grassy field.,93593,375763
+10591,coco-30k,There is a bird perched on top of a sign with a body of water in the background.,21709,316806
+10592,coco-30k,A very cute cat sitting on a park bench.,94084,353149
+10593,coco-30k,A woman petting a giraffe inside of a building.,20027,323375
+10594,coco-30k,a group of people standing next to a wooden fence and looking at a giraffe,64542,445014
+10595,coco-30k,A yellow fire hydrant sitting next to a manhole with steam pouring out of it.,99729,440559
+10596,coco-30k,A white bus sitting on top of a grass field.,28652,224862
+10597,coco-30k,A wooden bench sitting up against a lush green park.,33009,461007
+10598,coco-30k,A group of people walking down a sidewalk near a bus.,63135,552636
+10599,coco-30k,A few birds are on the roof of a house.,64165,15751
+10600,coco-30k,An indoor train platform and tracks with a passenger train pulled up next to the platform.,5529,89861
+10601,coco-30k,A bus driving down a rural country road surrounded by mountains.,52696,249670
+10602,coco-30k,"An orange, white, and gray train is sitting at the platform.",70392,500423
+10603,coco-30k,Eight swans are swimming in the calm waters.,59889,481628
+10604,coco-30k,THERE IS A BOAT IN THE WATER UNDER THE SKY,23664,112240
+10605,coco-30k,A young woman sits on a park bench wearing a hat.,45401,97479
+10606,coco-30k,THERE ARE ANIMALS THAT ARE GRASSING IN THE FIELD ,23318,141517
+10607,coco-30k,"A rural intersection with a stop sign that reads, 'don't STOP believing"".",91295,508818
+10608,coco-30k,A very cute black dog by a yellow fire hydrant.,81485,566027
+10609,coco-30k,THERE IS A CAT THAT IS SITTING ON THE PORCH ,89002,142719
+10610,coco-30k,THERE IS A WALL WITH FLOWERS ON IT AND A BIRD ,58228,154711
+10611,coco-30k,An Amtrak passenger train is making it's way down the tracks next to some large hills.,71396,90057
+10612,coco-30k,Some very cute sheep in a big field.,61690,424633
+10613,coco-30k,The train could be going as fast as lightning,85482,76513
+10614,coco-30k,A plane parked on the tarmac with with a connection for loading attached to it.,84092,93411
+10615,coco-30k,A red fire hydrant looms in front of a tall building.,37248,318224
+10616,coco-30k,A giraffe is crossing a dirt road and walking away from the trees.,45715,426948
+10617,coco-30k,A woman sits alone reading a book on a metal bench outside.,31422,359589
+10618,coco-30k,A dark and gloomy winter day in the city,66489,100594
+10619,coco-30k,An up close picture of a giraffe and his face and long neck that is reaching over a wooden fence.,9703,566135
+10620,coco-30k,A group of people are on a safari in a vehicle and they are viewing a giraffe.,57737,543181
+10621,coco-30k,a public transit bus on a city street,4645,284725
+10622,coco-30k,many cars driving on a city street near trees,65255,514417
+10623,coco-30k,two giraffes on a dirt ground near a wooden fence,659,37549
+10624,coco-30k,"A field filled full of sheep, grazing and eating in the pasture.",37540,31736
+10625,coco-30k,a close up of a giraffe drinking water,12922,409098
+10626,coco-30k,a number of giraffes in a field near trees ,64289,289486
+10627,coco-30k,A large bird standing on top of a wooden post.,5565,250680
+10628,coco-30k,a number of sheep in a field next to a truck,97598,315668
+10629,coco-30k,Two lambs that are standing in the grass.,4820,557907
+10630,coco-30k,A train sitting in the middle of a train station next to a platform.,78198,105261
+10631,coco-30k,"A car parked on the dirt, with a bunch of airplanes behind it.",542,133279
+10632,coco-30k,A giraffe standing next to a forest on top of a field.,43478,542248
+10633,coco-30k,A bird perched on top of a tree branch.,42699,162503
+10634,coco-30k,a number of plates of food on a table ,47279,111434
+10635,coco-30k,A red traffic light sitting next to tall buildings.,95754,197335
+10636,coco-30k,a close up of an the front of an amtrak train ,71661,475365
+10637,coco-30k,"A very beautiful woman wearing a black hat, black shirt and tie.",39706,360208
+10638,coco-30k,A lush green forest filled with lots of trees.,16404,472030
+10639,coco-30k,An old fire hydrant in the middle of the woods.,49949,66510
+10640,coco-30k,Three chairs on a sidewalk and a pigeon standing next to one of them.,3289,177468
+10641,coco-30k,A group of people standing inside of a moving tram.,96360,572462
+10642,coco-30k,A zebra next to giraffes in an enclosure,63585,241037
+10643,coco-30k,A herd of cattle standing on top of a dirt and grass field.,60463,549936
+10644,coco-30k,A red fire hydrant sitting on the side of a road.,97668,313888
+10645,coco-30k,A man sitting on top of a purple bench on a tennis court.,66003,272048
+10646,coco-30k,A group of sheep standing on a road and a road side.,18508,251206
+10647,coco-30k,A New york subway station with a sign stating track 2 and track 4.,39435,485269
+10648,coco-30k,A couple of sheep standing on top of snow covered ground.,89475,380693
+10649,coco-30k,A train traveling down tracks next to a  building.,87877,20381
+10650,coco-30k,A herd of sheep standing on top of a lush green field,74378,375449
+10651,coco-30k,A train traveling past a brick wall near a tank.,95979,509404
+10652,coco-30k,A large white sheep standing next to other sheep.,79742,12062
+10653,coco-30k,A CGI man sitting on top of a CGI hospital bed.,72160,208778
+10654,coco-30k,"A bird flying over an ocean, with a wave crashing behind it.",22502,174363
+10655,coco-30k,A green car traveling down a street next to a  bus.,81887,165455
+10656,coco-30k,A small red bird perched by a wooden flower box,28173,464251
+10657,coco-30k,A plane flying  over a fence away from the airport,18376,391006
+10658,coco-30k,An odd couple of formal woman in black dress and pearls with casual boy in a cap and untidy clothes and hair.,84218,260478
+10659,coco-30k,A stop sign that has various stickers on it.,81767,76648
+10660,coco-30k,An orange sign that has a picture of a man holding a flag.,99055,266363
+10661,coco-30k,A stop sign is next to an electronic traffic signal.,25657,245049
+10662,coco-30k,black and white stripped  poles with stop lights attached,72986,185721
+10663,coco-30k,A classic car waiting at a 3-way stop sign.,11148,198164
+10664,coco-30k,Even a giraffe looks next to a sauropod.,54706,165543
+10665,coco-30k,A giraffe is eating from a leafy tree. ,46906,279388
+10666,coco-30k,A group of animals standing on top of a grass covered field.,18957,295231
+10667,coco-30k,A tall wooden pole with two street signs hanging from it.,23022,228415
+10668,coco-30k,A plaque on the side of a stone bench.,68381,194729
+10669,coco-30k,A tree sitting on top of a hillside near a bench.,26182,57917
+10670,coco-30k,Two zebras and a giraffe in a zoo enclosure. ,13549,461339
+10671,coco-30k,A group of sheep sitting next to a tree.,78066,178994
+10672,coco-30k,A cat laying on top of a wooden bench.,5645,46316
+10673,coco-30k,A red and white fire hydrant that is next to parking lot. ,49134,34580
+10674,coco-30k,A purple and yellow train traveling down train tracks.,1448,1374
+10675,coco-30k,A large building with a clock on it's face and a bird statue on top.,74524,376767
+10676,coco-30k,A large clock tower with a clock on it's face.,90784,12959
+10677,coco-30k,A blue and white train parked next to a loading platform.,68916,55545
+10678,coco-30k,a woman in black walking down a sidewalk by herself ,24170,403515
+10679,coco-30k,a little cat stretching by some apples ,50611,411832
+10680,coco-30k,A train covered in graffiti on top of train tracks.,45079,368456
+10681,coco-30k,A group of giraffe standing next to each other.,95759,498610
+10682,coco-30k,A group of flamingos standing next to each other in water.,49480,266852
+10683,coco-30k,A red fire hydrant sitting in front of a brick building.,33080,446218
+10684,coco-30k,A bird perched on top of a tree filled with leaves.,59473,100489
+10685,coco-30k,A sidewalk sitting along side of a street under a billboard.,30425,215356
+10686,coco-30k,A woman sitting on a bus while holding a brown dog.,60451,23579
+10687,coco-30k,A city street filled with lots of traffic.,88233,533378
+10688,coco-30k,A train sitting next to a loading area near a house.,9100,533069
+10689,coco-30k,A red caboose with a man hanging off the back of it.,36209,408818
+10690,coco-30k,A park with many trees and benches at night. ,78831,192192
+10691,coco-30k,An airplane on a large field stand on the ground. ,84393,359278
+10692,coco-30k,A white bus sitting next to lots of buildings.,5060,258291
+10693,coco-30k,A baby giraffe drinking milk from it's parent.,62761,407039
+10694,coco-30k,The intersection of spring st and 6th avenue.,18665,421673
+10695,coco-30k,"A city block with people, cars, buses and a street vendor. ",81011,66460
+10696,coco-30k,A group of giraffe eating food from a tree.,90411,296816
+10697,coco-30k,A red traffic with a mirror hanging off the side of it.,33637,240173
+10698,coco-30k,A light brown bird perched on a cup someone is holding with trees in the background.,12387,437240
+10699,coco-30k,A giraffe spreads its legs in order to get its head closer to the ground.,93613,7506
+10700,coco-30k,A road sign giving directions and a Stop sign on a roadside ,37704,372246
+10701,coco-30k,Several people standing together with a red stoplight behind them.,4968,264375
+10702,coco-30k,Two trains passing by each other during the day time. ,74159,203081
+10703,coco-30k,A group of people that are holding onto sheep.,38300,56504
+10704,coco-30k,A big giraffe up close looking at you.,54189,315792
+10705,coco-30k,A subway terminal with passengers and luggage traveling.,26772,68128
+10706,coco-30k,A guy takes a picture of his car's rear view mirror. ,75239,576015
+10707,coco-30k,A lot of traffic on the road in the city.,4463,120412
+10708,coco-30k,Benches on a beach being washed over by waves.,45314,435751
+10709,coco-30k,A black and white photo of a snow covered bench.,32891,134343
+10710,coco-30k,A bunch of antelopes are seen roaming the plains.,90114,338531
+10711,coco-30k,Three small items sit on an outside bench. ,99691,100166
+10712,coco-30k,The street worker is holding a stop sign near a truck.,79427,559884
+10713,coco-30k,"Two cats, brown  and black cats on a bench",94789,481911
+10714,coco-30k,two colorful parrots sitting on some tree branches while one chews on it ,28272,537301
+10715,coco-30k,a stop sign sittin on a pole that is somewhat broken ,22250,336587
+10716,coco-30k,A number of trains sitting in a warehouse,36870,129285
+10717,coco-30k,Three giraffes are sitting on the ground. ,63101,67587
+10718,coco-30k,a crowd of people getting on a  tour bus ,83591,110330
+10719,coco-30k,A passenger bus that is making a turn.,90787,531163
+10720,coco-30k,The giraffe is eating amongst the tall trees.,36733,449259
+10721,coco-30k,the bus is blue and is stopped. Some people are standing waiting for it,74423,270189
+10722,coco-30k,An orange road construction sign near a curve in the road.,34211,322887
+10723,coco-30k,the bench is completely covered in snow so is the tree,78186,167155
+10724,coco-30k,"A parking lot with a car, three buses, and a semi.",34931,171464
+10725,coco-30k,A bird that is perched on a branch.,94814,367433
+10726,coco-30k,some little goats and sheep standing next to a larger goat ,69194,264737
+10727,coco-30k,the signs on the post are warnings for vehicles.,15582,491482
+10728,coco-30k,the giraffe is standing up eating from the tree,57915,540925
+10729,coco-30k,a person walks along a beach as some bird play in the water ,96200,389869
+10730,coco-30k,The black cat is wondering what isw behind the wall.,48138,385139
+10731,coco-30k,A bird sitting in a tree on a branch.,95432,440500
+10732,coco-30k,Volunteer firemen with their truck shooting out a jet of water,8047,127971
+10733,coco-30k,A man with camera taking a photo of sheep ,13078,139512
+10734,coco-30k,A man with camera watching a group of giraffes,71213,324553
+10735,coco-30k,Articulated bus and taxi in light traffic crossing an intersection.,81097,408840
+10736,coco-30k,A daytime shot of the Fremont East District street in Las Vegas,34885,555476
+10737,coco-30k,Blurry photograph of a commuter train coming in to a station,52361,276596
+10738,coco-30k,"A zoo keeper on a scale holding a giraffe with a ""me gusta face"" ",75227,34617
+10739,coco-30k,A hybrid diesel-electric commuter bus on the street in England,90590,497867
+10740,coco-30k,"A white sign is displayed, reading ""Bart Ba.""",22430,459590
+10741,coco-30k,A transit bus with a motorcycle beside it riding down a street.,60103,478240
+10742,coco-30k,A giraffe trying to cross a dirt road quickly.,15821,574725
+10743,coco-30k,The traffic light is clearly visible for us to see. ,26480,379760
+10744,coco-30k,A small lamb with a blue rope tied around its head. ,8116,3932
+10745,coco-30k,a park bench in the midst of flowers and greenery ,15931,510515
+10746,coco-30k,Road signs giving directions and a car parked next to it,14783,216006
+10747,coco-30k,Black and white picture with a stop light at tree line level.,67011,433483
+10748,coco-30k,A subway station above groundtrain with a small green building.,89354,278747
+10749,coco-30k,a police car between other parked cars one by a fire hydrant hum,94824,563040
+10750,coco-30k,A Giraffe standing in green grass with a house in the background.,49839,502630
+10751,coco-30k,The stop sign has writing on the front side of it. ,66173,66239
+10752,coco-30k,A man and a woman in wedding attire feeding a giraffe.,16836,531928
+10753,coco-30k,several yellow trains with graffiti designs on them,53627,175061
+10754,coco-30k,a sanctuary sign and a tall clock tower,83307,76149
+10755,coco-30k,a big boat is going down a small river,63668,133611
+10756,coco-30k,The train is about to go under the bridge.,20367,459919
+10757,coco-30k,This zoo exhibit is home to a large group of girrafes,85869,406189
+10758,coco-30k,The white paint is chipping off of the guard rail.,37778,503467
+10759,coco-30k,The train travels near water with mountains in the background.,2584,246616
+10760,coco-30k,Two large colorful birds touch their beaks together.,29637,497094
+10761,coco-30k,a big bus driving down the road next to another bus ,79593,78465
+10762,coco-30k,The traffic signal is at the intersection near a large building.,69868,260266
+10763,coco-30k,A passenger bus that is driving down the street.,55022,42408
+10764,coco-30k,A group of giraffes that are standing in the grass.,69624,553034
+10765,coco-30k,a lady observing a woman carrying two large bags and a man doing karate,49594,330053
+10766,coco-30k,A light that is above a white sign.,544,208708
+10767,coco-30k,A couple of people sitting on top of a wooden bench.,186,537153
+10768,coco-30k,A man holding and pointing to a jumbo remote control in clear package in a store aisle.,29784,92332
+10769,coco-30k,A person sitting on top of a wooden bench near a field.,7975,407532
+10770,coco-30k,A very tall building with lots of windows.,99415,230795
+10771,coco-30k,An empty brown bench standing in a field next to a wooded area.,58703,417957
+10772,coco-30k,A fire hydrant sitting on the side of the road.,41363,528731
+10773,coco-30k,A yellow and white train traveling past a train station.,50096,393274
+10774,coco-30k,a woman standing beside a fire hydrant and posing for the camera ,73160,73832
+10775,coco-30k,A lady in pink sitting on a bench next to a man standing in a beige suit.,44348,129690
+10776,coco-30k,A crow approaches a cardboard pizza box on the ground and opens it,44106,20541
+10777,coco-30k,"Brown, white, and black rams eating on a hill. ",8362,306363
+10778,coco-30k,A stop sign that has been written on with a black marker.,72824,5635
+10779,coco-30k,A stop sign on a pole near a road.,54997,259728
+10780,coco-30k,a purple bus standing outside the building and a woman coming out,25437,527961
+10781,coco-30k,The animals are in the cages hanging from the wire.,73874,564419
+10782,coco-30k,Blue and white passenger train sitting in a storage yard. ,15121,350068
+10783,coco-30k,very many planes being offloaded at the airport,23882,285114
+10784,coco-30k,a small toys with so many people in it,19101,145562
+10785,coco-30k,a scene of old cars possibly from the nineteen fifties and an old fire hydrant  ,29090,406103
+10786,coco-30k,A herd of sheep standing on top of a dirt field.,28275,430856
+10787,coco-30k,A yellow bird sitting on top of a tree on a branch.,75089,451772
+10788,coco-30k,a brown brick house with so many windows,83416,21688
+10789,coco-30k,A group of books on top of a book shelf.,88,159561
+10790,coco-30k,A giraffe eating leaves off a skinny tree. ,57430,334466
+10791,coco-30k,A line of multiple buses parked along a wall.,50517,476005
+10792,coco-30k,many woolly sheep standing together in the field,21057,364322
+10793,coco-30k,Two street signs on top of a stop sign.,25882,239843
+10794,coco-30k,"a sidewalk with a fence, street signs, and a lot of trees along it ",82566,236182
+10795,coco-30k,"A street view of tall buildings, street lights and traffic lights.",62170,447758
+10796,coco-30k,A public transportation bus near a curb with a bicycle rack.,66495,311909
+10797,coco-30k,A large stone bench sitting next to rose bushes.,39061,150875
+10798,coco-30k,A plane sitting on top of an airport tarmac.,23761,331405
+10799,coco-30k,a person holding a camera up to the window,7155,66320
+10800,coco-30k,A couple of street signs sitting on top of a metal pole.,10051,538690
+10801,coco-30k,A train covered in graffiti sitting on top of train tracks.,67351,456046
+10802,coco-30k,A bird soaring over a lush green park.,7374,230888
+10803,coco-30k,Two giraffe standing next to a tree covered hillside.,14392,329494
+10804,coco-30k,People getting ready to board a light plane on an airstrip.,58475,54344
+10805,coco-30k,A train traveling down tracks out in a rural country area.,14217,516681
+10806,coco-30k,A train traveling down train tracks next to trees.,50682,2894
+10807,coco-30k,a sign showing birds are not allowed in the area,76558,347099
+10808,coco-30k,A cat is dressed like santa with a meme put together.,12135,228746
+10809,coco-30k,The man is holding a large bird outside. ,74076,221232
+10810,coco-30k,The bird is perched on a dying flower outside. ,68492,139873
+10811,coco-30k,A red and black truck with a man riding on back of it.,10045,566364
+10812,coco-30k,Two giraffe and a zebra standing in a enclosure.,38035,494679
+10813,coco-30k,A woman in sunglasses is in a picture with a giraffe. ,70250,189550
+10814,coco-30k,A cake cover is made to look like a wire birdcage. ,91445,15260
+10815,coco-30k,black kids lying on a bench posing on a photo,36290,422676
+10816,coco-30k,people crossing a zebra crossing and vehicles standing,71297,480140
+10817,coco-30k,A red fire hydrant in the middle of the grass. ,94525,50485
+10818,coco-30k,A giraffe eating leave from a small tree.,55186,92526
+10819,coco-30k,a hydrant placed besides a road in the street,67073,391161
+10820,coco-30k,two brown dogs seated on a bench with their string,18107,515226
+10821,coco-30k,The view of a giraffe through some vegetation. ,15391,135978
+10822,coco-30k,A white bus driving down a street near buildings.,39164,416543
+10823,coco-30k,Three giraffes stand in the clearing. by the edge of the grass.,9528,378723
+10824,coco-30k,An open window with a bench next to it,40641,222811
+10825,coco-30k,A woman holding an umbrella in the rain ,30057,401018
+10826,coco-30k,A wooden bench sitting on a beach next to the ocean.,58839,81897
+10827,coco-30k,"A city street with cabs, people and traffic lights",62728,252292
+10828,coco-30k,"A road with traffic lights, street lights and cars ",98888,513646
+10829,coco-30k,a table that has a train model on it with other cars and things,67819,157955
+10830,coco-30k,A city bus on a city street transporting people.,60735,10056
+10831,coco-30k,A train coming down the tracks by a road ,81028,251211
+10832,coco-30k,A train traveling down tracks next to a lush forest.,22393,241297
+10833,coco-30k,"An African type landscape with giraffes, wildebeests and antelope.",36378,296317
+10834,coco-30k,a sign hanging up that says waterman ave,82255,432373
+10835,coco-30k,A girl putting her hands in the water spraying from a fire hydrant ,18011,110460
+10836,coco-30k,A red water hydrant in the field next to a road,16267,27246
+10837,coco-30k,A group of people walking down a sidewalk past a parking meter.,55864,134870
+10838,coco-30k,A small airplane is flying against the blue sky.,7430,41276
+10839,coco-30k,A bus driving down a street past tall houses.,18566,154168
+10840,coco-30k,Some very big pretty trains at the station.,79356,550372
+10841,coco-30k,Some fancy dressed folks on some horses in a crowd.,36116,94055
+10842,coco-30k,A beautiful old steam locomotive in the railhouse,75040,391158
+10843,coco-30k,A wet view of a street with people crossing in front of buses.,84178,132982
+10844,coco-30k,A giraffe bust hanging by a Rain Forest Cafe Sign.,60820,186073
+10845,coco-30k,A white bird walking through a shallow area of water.,36459,29160
+10846,coco-30k,A bird standing with its huge wings open near a fence.,21904,261906
+10847,coco-30k,A picture of a busy downtown intersection with a tuning bus.,3700,147195
+10848,coco-30k,A man walking with two elephants out side.,39531,570594
+10849,coco-30k,A red traffic stop sign with a blank white sign below it.,29351,460229
+10850,coco-30k,The airplane has landed behind a fence with barbed wire,87841,490413
+10851,coco-30k,A large red stop sign on a metal pole.,7511,415964
+10852,coco-30k,Three giraffes grazing in a forested area. ,60788,98808
+10853,coco-30k,A large train is coming down the track between a beautiful mountain.,48828,65981
+10854,coco-30k,A herd of sheep standing below very tall buildings.,89239,68291
+10855,coco-30k,A train going down the train tracks in a building. ,78161,565331
+10856,coco-30k,ranodm bus pulled over on the side of the road,27940,90626
+10857,coco-30k,A yellow bus driving down a road under a tall structure.,76238,508165
+10858,coco-30k,A beautiful woman playing with a small green bird.,48734,97800
+10859,coco-30k,A road with cars and buses near a building.,25850,245162
+10860,coco-30k,the green double decker  bus is parked and ready to go.,50102,357552
+10861,coco-30k,A bird walks on sand during the day,57670,158250
+10862,coco-30k,A tall building with four double decker buses driving along a parking lot.,49347,334371
+10863,coco-30k,The blue and white bus is travelling down the street.,4321,387515
+10864,coco-30k,A group of cars on a city a street.,55819,224111
+10865,coco-30k,A man that has a happy new  year hat on.,94830,72238
+10866,coco-30k,A beautiful sunset occurs next to a stadium.,31575,226634
+10867,coco-30k,A man that is sitting on a horse.,95081,494620
+10868,coco-30k,A couple of ducks standing on the side of a road.,81899,326995
+10869,coco-30k,a large plane is docked at the airport and connected,32291,110721
+10870,coco-30k,A bird perched on top of a leafless tree under a blue sky.,34474,22488
+10871,coco-30k,A small yellow bird on a small branch.,17027,402519
+10872,coco-30k,A large and small giraffe standing in a grassy field. ,62552,302298
+10873,coco-30k,The picnic table under the tree is empty of people.,71052,551350
+10874,coco-30k,A traffic sign sitting on the side of a road.,76868,499537
+10875,coco-30k,A bird sitting on a branch of plants.,30071,215781
+10876,coco-30k,A large bird that is standing on some rocks by a river.,30566,19042
+10877,coco-30k,A large building that has a train passing by it.,68337,221190
+10878,coco-30k,A number of signs pointing to different businesses.,86415,392534
+10879,coco-30k,A yellow fire hydrant with a cartoon face drawn on it.,42515,147338
+10880,coco-30k,A large red sign on a metal pole.,89504,218388
+10881,coco-30k,A bunch of lambs standing around in a field behind a fence. ,17842,45467
+10882,coco-30k,A large group of birds in the water.,45910,17260
+10883,coco-30k,A large white bird in the open water.,11468,316423
+10884,coco-30k,A couple of traffic lights sitting under a cloudy sky.,50668,368117
+10885,coco-30k,A giraffe walking across a lush green field.,45620,1063
+10886,coco-30k,a group of sheep are all outside in the soil together,2501,91488
+10887,coco-30k,A street sign hanging from the side of a metal pole.,95600,276731
+10888,coco-30k,An old yellow train is waiting at the station.,14915,66135
+10889,coco-30k,a  yellow fire hydrant on the corner of a street,74328,278375
+10890,coco-30k,An old fashioned street sign in a town on the corner. ,42925,268496
+10891,coco-30k,People sit under umbrellas on benches with a statue on a brick sidewalk.,36500,302222
+10892,coco-30k,A small bus driving past a very tall pole.,21544,280733
+10893,coco-30k,A couple of older men sitting on top of a bench.,75548,427113
+10894,coco-30k,Three giraffes in an enclosure are in different poses.,62751,19447
+10895,coco-30k,A passenger train that is stopped at the station for loading of passengers. ,71848,501824
+10896,coco-30k,A blue and yellow train sitting in a train station.,30888,367900
+10897,coco-30k,five sheep standing on a wide open field,2796,152731
+10898,coco-30k,Two giraffes standing around in the middle of a field.,19472,393282
+10899,coco-30k,A bird is perched on a boat which is anchored in the water. ,68968,56562
+10900,coco-30k,A group of withering flowers by a road side.,69966,341929
+10901,coco-30k,A couple of sheep standing next to each other on a field.,94958,22589
+10902,coco-30k,A bird perched on a metal bar next to the sea,37103,429839
+10903,coco-30k,A double decker bus parked on the street.,81523,507330
+10904,coco-30k,two trains parked on the tracks next to some platforms ,39077,410951
+10905,coco-30k,two boxes covered with random photos of women ,63661,281820
+10906,coco-30k,An worn out rainbow colored park bench seat,7373,46144
+10907,coco-30k,A red and black train traveling through a grass covered countryside.,20766,274606
+10908,coco-30k,a large herd of sheep walking down a dirt road.,47065,171601
+10909,coco-30k,A black cat laying on top of the arm of a red chair.,71646,466988
+10910,coco-30k,Three zebra and four giraffe inside a fenced area.,4048,64359
+10911,coco-30k,A young woman sitting on a wooden bench with a dog.,56752,216051
+10912,coco-30k,Vehicle traffic in an uban area during winter.,38099,379086
+10913,coco-30k,A red fire hydrant on a city street sidewalk.,44237,129547
+10914,coco-30k,Four girls pose in front of a bus advertising The 1 Second Film.,63870,129571
+10915,coco-30k,Two sheep grazing the field in a mountainous area. ,16519,442149
+10916,coco-30k,two pay telescopes are on a deck looking out to the ocean. ,49468,451172
+10917,coco-30k,The passenger bus is stopping alongside of the street.,81233,212346
+10918,coco-30k,The Stop sign has been hit and is leaning to the side.,48416,136400
+10919,coco-30k,A train coming up to a railroad crossing.,22607,188918
+10920,coco-30k,A man is on the corner on a city street.,50376,315696
+10921,coco-30k,A worn out street sign is at an intersection.,39833,83477
+10922,coco-30k,Emergency paramedic medical workers caring for an infant on a train station walkway. ,95750,235644
+10923,coco-30k,A bus with no roof has lots of seats in back.,31296,132336
+10924,coco-30k,this is a cat on a chair with a hat,406,287033
+10925,coco-30k,a old bench and a small chair sitting beside it,43039,256403
+10926,coco-30k,a man sitting on a green bench in a park,68868,446909
+10927,coco-30k,a few animals that are in side a fence,16828,332901
+10928,coco-30k,A group of people that are behind a bus.,89007,353180
+10929,coco-30k,A city traffic light is red with a large billow of smoke in the background.,93794,306303
+10930,coco-30k,A flock of sheep grazing in an open field.,16915,334542
+10931,coco-30k,A street sign on the side of of a wooded area.,65250,226629
+10932,coco-30k,This is a train on  the track with people ready to board,36517,459303
+10933,coco-30k,two giraffes are standing together outside a barn,513,153299
+10934,coco-30k,A giraffe in a dry savannah with dry shrubs,73334,275210
+10935,coco-30k,Two giraffes are in a background of tall trees.,73986,294423
+10936,coco-30k,A neon green walking sign has an arrow under it.,11497,56413
+10937,coco-30k,A black and white train is in an underpass.,44308,403864
+10938,coco-30k,A train that is sitting on tracks above water.,2777,482799
+10939,coco-30k,A sign indicating Florida Avenue and another one stating the speed limit is 35.,98986,568863
+10940,coco-30k,A small aircraft parked on a grass field,59926,321424
+10941,coco-30k,"A yellow and red van that reads "" Foot Stinks "" on it's right passenger door.",1377,296825
+10942,coco-30k,"A red stop sign hanging from a pole with "" Never "" and "" Loving "" painted on it.",8775,227134
+10943,coco-30k,A blue rusted train engine sitting on top of rail tracks.,19654,519338
+10944,coco-30k,"Lot of the building, behind the fence, full of garbage",43818,4093
+10945,coco-30k,A yellow school bus driving past a traffic light.,71868,538255
+10946,coco-30k,A flock of sheep grazing in a field of grass.,58454,200541
+10947,coco-30k,A couple of little girls standing in front of a metal fence.,68317,459320
+10948,coco-30k,A tall giraffe standing next to a bunch of trees.,21726,478406
+10949,coco-30k,A train sitting next to a loading platform with people standing on it.,7249,49060
+10950,coco-30k,A white and yellow train traveling through a rural country side.,78529,208648
+10951,coco-30k,A large mirror reflecting a bus driving down a street.,85561,52527
+10952,coco-30k,A herd of goats walking along a dirt road.,44583,239148
+10953,coco-30k,THERE IS A BENCH IN FRONT OF TE LAKE ,70166,395575
+10954,coco-30k,There are two cars on the road at this intersection.,365,139468
+10955,coco-30k,Stop sign at the intersection of Adams and Idaho streets.,3476,398525
+10956,coco-30k,A wooden park bench sitting in the middle of a forest.,99592,75076
+10957,coco-30k,A couple of giraffe standing next to a forest.,13022,5418
+10958,coco-30k,A bird standing next to a lot of tall grass.,84936,475223
+10959,coco-30k,THERE IS A PERSON THAT IS SITTING IN THE BOAT ON THE WATER,69637,484551
+10960,coco-30k,A laptop computer on a table in the passenger cabin of an airplane.,71060,227656
+10961,coco-30k,A group of three parked buses in front of a tall building.,88568,409921
+10962,coco-30k,a street a street light a traffic light and some trees,46792,287967
+10963,coco-30k,a red and yellow bus is parked some people and cars on a street,40201,242270
+10964,coco-30k,A young person playing a Nintendo ds while laying on a bed.,56849,167271
+10965,coco-30k,A fire hydrant stands on a corner of a sidewalk.,90908,187495
+10966,coco-30k,"Close up of a traffic light with three lights, the top illuminated red with a person image, the second down not illuminated, and the bottom on hanging down.",31062,227125
