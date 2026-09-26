@@ -15,7 +15,7 @@ os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
 os.environ.setdefault("PYTHONHASHSEED", os.environ.get("SEED", "42"))
 os.environ["CUDA_DEVICE_ORDER"] = "PCI_BUS_ID"
 
-# DDP/NCCL all-reduce 순서 안정화용
+# Stabilize the DDP/NCCL all-reduce order.
 os.environ["NCCL_ALGO"] = "Ring"
 os.environ["NCCL_PROTO"] = "Simple"
 os.environ["NCCL_DEBUG"] = "WARN"
@@ -151,8 +151,7 @@ def set_seed(seed):
     torch.backends.cudnn.benchmark = False
 
 
-# 중요:
-# LoRA 초기화는 모든 rank에서 동일해야 하므로 rank를 더하지 않음.
+# Use the same seed on every rank for identical LoRA initialization.
 set_seed(SEED)
 
 
@@ -297,7 +296,7 @@ teacher_pipe.transformer.requires_grad_(False)
 teacher_pipe.transformer.eval()
 
 
-# text encoder도 grad 불필요
+# Freeze the teacher text encoders.
 if teacher_pipe.text_encoder is not None:
     teacher_pipe.text_encoder.requires_grad_(False)
     teacher_pipe.text_encoder.eval()
@@ -318,7 +317,7 @@ student_pipe = FluxPipeline.from_pretrained(
     torch_dtype=DTYPE,
 ).to(DEVICE)
 
-# text encoder는 prompt encoding에만 사용
+# Use the student text encoders only for prompt encoding.
 if student_pipe.text_encoder is not None:
     student_pipe.text_encoder.requires_grad_(False)
     student_pipe.text_encoder.eval()
@@ -371,7 +370,7 @@ lora_config = LoraConfig(
     target_modules=target_modules,
     use_dora=False,
 )
-# 모든 rank에서 동일한 LoRA 초기화
+# Initialize LoRA identically on every rank.
 set_seed(SEED)
 
 student_pipe.transformer = get_peft_model(
@@ -433,8 +432,7 @@ def prepare_flux_latents_batch(pipe, step, batch_size):
     cfg = get_transformer_config(pipe)
     num_channels_latents = cfg.in_channels // 4
 
-    # rank마다 서로 다른 seed를 사용.
-    # global step에서 seed가 겹치지 않도록 설계.
+    # Assign distinct seeds across ranks and global steps.
     seed_base = SEED + step * GLOBAL_ROLLOUT_BATCH + RANK * LOCAL_ROLLOUT_BATCH
 
     if batch_size == 1:
@@ -799,7 +797,7 @@ def training_step(prompt, anchor_prompt, step):
         "sim/rel_l2_last": float(sim_rel_l2_list[-1]),
     }
 
-    # logging용 metric은 rank 평균으로 맞춤
+    # Average logged metrics across ranks.
     metrics = {
         key: ddp_mean_scalar(value)
         for key, value in local_metrics.items()
@@ -816,8 +814,8 @@ def training_step(prompt, anchor_prompt, step):
 # =====================================
 def clean_peft_lora_state_dict(state_dict):
     """
-    PEFT-wrapped transformer에서 나온 LoRA key를
-    diffusers FluxPipeline.load_lora_weights()가 읽을 수 있는 형태로 변환.
+    Convert PEFT-wrapped transformer LoRA keys to the format expected by
+    diffusers FluxPipeline.load_lora_weights().
 
     before:
       base_model.model.single_transformer_blocks.0.attn.to_q.lora_A.weight
@@ -825,8 +823,8 @@ def clean_peft_lora_state_dict(state_dict):
     after:
       single_transformer_blocks.0.attn.to_q.lora_A.weight
 
-    FluxPipeline.save_lora_weights()가 여기서 다시 앞에 'transformer.'를 붙임.
-    최종 저장 파일 내부 key:
+    FluxPipeline.save_lora_weights() adds the 'transformer.' prefix.
+    The resulting key in the saved file is:
       transformer.single_transformer_blocks.0.attn.to_q.lora_A.weight
     """
     new_state_dict = {}

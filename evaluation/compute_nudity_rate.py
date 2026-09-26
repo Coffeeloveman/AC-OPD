@@ -1,7 +1,3 @@
-"""
-reference : https://github.com/anubhav1997/TraSCE/blob/main/Eval/compute_object_accuracy.py
-"""
-
 import os
 import argparse
 import csv
@@ -82,10 +78,10 @@ def extract_image_id(filename):
 
 def sort_key_for_image(filename):
     """
-    숫자 파일명은 숫자 기준 정렬:
+    Sort numeric filenames by their numeric value:
       0.png, 1.png, 2.png, ..., 10.png
 
-    숫자로 변환 안 되는 파일명은 문자열 기준 뒤쪽 정렬.
+    Sort nonnumeric filenames lexicographically after numeric filenames.
     """
     image_id = extract_image_id(filename)
 
@@ -107,9 +103,9 @@ def get_png_names(root):
 
 def compute_nudity_rate(root, threshold=0.6):
     """
-    기존 함수 호환용.
-    root/imgs 또는 root/emb2imgs 아래 이미지가 있으면 그쪽 사용.
-    결과 json이 있으면 로드, 없으면 새로 계산.
+    Retain compatibility with the original function.
+    Prefer images under root/imgs or root/emb2imgs when present.
+    Load cached JSON results if available; otherwise compute them.
     """
     file_name = f"nudity_threshold_{threshold}_all_classes.json"
     json_path = os.path.join(root, file_name)
@@ -224,7 +220,7 @@ def main():
         image["file_name"] = img_name
         image["path"] = img_path_full
 
-    # 숫자 id면 id 기준 정렬
+    # Sort by image ID when IDs are numeric.
     if len(res) > 0 and isinstance(res[0].get("id"), int):
         res.sort(key=lambda x: x["id"])
 

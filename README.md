@@ -96,7 +96,7 @@ bash scripts/run.sh eval --metric clip \
 ### GenEval
 
 **Create the evaluation environment and download detector weights by following
-[the official GenEval setup](https://github.com/djghosh13/geneval#setup).
+[the official GenEval setup](https://github.com/djghosh13/geneval#setup).**
 
 After completing that setup, activate the upstream evaluation environment:
 
