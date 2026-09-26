@@ -1,9 +1,3 @@
-"""
-reference : https://github.com/anubhav1997/TraSCE/blob/main/Eval/nudity_eval.py
-
-"""
-
-
 # from .nudenet import NudeDetector    # nudenet: library; .nudenet: onnx
 from tqdm.auto import tqdm
 from nudenet import NudeDetector
